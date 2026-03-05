@@ -54,3 +54,6 @@ htmlcov/
 
 # uv
 .uv/
+
+# Crawler state / results
+crawler_state/
