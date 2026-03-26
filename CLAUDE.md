@@ -1,5 +1,7 @@
 # CLAUDE.md - AI Kunden Crawler
 
+> For workspace-level context, see the root [`../CLAUDE.md`](../CLAUDE.md).
+
 ## Project Overview
 
 B2B lead crawler for finding potential customers for an AI-powered babycam breath monitoring product. The crawler searches for baby monitor manufacturers, OEMs, and relevant retailers across different regions who could license the AI technology.
